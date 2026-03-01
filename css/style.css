@@ -1,0 +1,167 @@
+@charset "UTF-8";
+/* ===== Variables ===== */
+/* ===== Mixins ===== */
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background-color: hsl(185, 75%, 39%); /* ფონის ძირითადი ფერი */
+}
+
+/* ===== Background (Figma like) ===== */
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  /* ძირითადი ფონი (თუ Figma-ში სხვაა, აქ შეცვალე) */
+  background: linear-gradient(135deg, #19a2ae, #118ab2);
+}
+
+/* საერთო სტილი ყველა background სურათისთვის */
+.bg-circle {
+  position: absolute;
+  z-index: 0; /* card-ის უკან */
+  pointer-events: none;
+  user-select: none;
+  transform-origin: center;
+  display: block;
+}
+
+/* ზედა-მარცხენა წრე */
+.bg-circle--top {
+  width: 1100px;
+  height: 1300px;
+  top: -550px;
+  left: -520px;
+  opacity: 0.5;
+  transform-origin: center;
+}
+
+/* ქვედა-მარჯვენა წრე */
+.bg-circle--bottom {
+  width: 1300px;
+  height: 1500px;
+  bottom: -650px;
+  right: -560px;
+  opacity: 0.25;
+  transform-origin: center;
+}
+
+/* ===== Card ===== */
+.card {
+  position: relative;
+  z-index: 2;
+  width: 350px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.22);
+}
+
+/* ===== Cover (top pattern area) ===== */
+.card__cover {
+  height: 140px;
+  /* თუ გაქვს ფიგმადან cover/pattern სურათი, ჩაანაცვლე ეს გზა */
+  background-image: url("img/bg-pattern-card.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* თუ svg არ გაქვს და უბრალოდ ფერი გინდა:
+     background: #41cbd3;
+  */
+}
+
+/* ===== Avatar ===== */
+.card__avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffffff;
+  position: absolute;
+  left: 50%;
+  top: 140px;
+  transform: translate(-50%, -50%);
+  display: block;
+}
+
+/* ===== Body ===== */
+.card__body {
+  padding: 60px 24px 18px;
+  text-align: center;
+}
+
+.card__name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.card__age {
+  margin-left: 8px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.card__location {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* divider line */
+.card__divider {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Stats ===== */
+.stats {
+  margin: 0;
+  padding: 18px 24px 22px;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+
+.stats__item {
+  display: grid;
+  gap: 4px;
+}
+
+.stats__value {
+  font-size: 16px;
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.stats__label {
+  font-size: 11px;
+  letter-spacing: 0.4px;
+  color: #6b7280;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 420px) {
+  .card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

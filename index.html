@@ -1,12 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ka">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile Card</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    
+
+  <main class="page">
+     <!-- ფონური წრეები -->
+  <img class="bg-circle bg-circle--top" src="img/Oval Copy 30.png" alt="" aria-hidden="true">
+  <img class="bg-circle bg-circle--bottom" src="img/Oval Copy 32.png" alt="" aria-hidden="true">
+    <section class="card">
+      <div class="card__cover">
+        <!-- cover image -->
+        <img class="card__cover-img" src="img/cover.png" alt="Cover" />
+
+        <!-- avatar -->
+        <img class="card__avatar" src="img/avatar.png" alt="Avatar" />
+      </div>
+
+      <div class="card__body">
+        <h1 class="card__name">Victor Crest <span class="card__age">26</span></h1>
+        <p class="card__location">London</p>
+
+        <div class="card__divider"></div>
+
+        <ul class="stats">
+          <li class="stats__item">
+            <span class="stats__value">80K</span>
+            <span class="stats__label">Followers</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__value">803K</span>
+            <span class="stats__label">Likes</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__value">1.4K</span>
+            <span class="stats__label">Photos</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
 </body>
 </html>
